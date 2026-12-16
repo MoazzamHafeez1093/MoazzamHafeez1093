@@ -59,14 +59,14 @@ looking_for: DevOps / Cloud Engineer roles (Pakistan + Remote)
 
 <div align="center">
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=MoazzamHafeez1093&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&hide=stars,issues" height="170"/>
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MoazzamHafeez1093&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=kotlin,php,java" height="170"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=MoazzamHafeez1093&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&hide=stars,issues" height="150"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MoazzamHafeez1093&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=kotlin,php,java" height="150"/>
 
 </div>
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MoazzamHafeez1093&theme=tokyo-night&hide_border=true&area=true)](https://github.com/MoazzamHafeez1093)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MoazzamHafeez1093&theme=tokyonight" width="100%"/>
 
 </div>
 
